@@ -33,7 +33,10 @@ cask "v2mac" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/V2Mac.app"]
   end
 
-  uninstall quit: "io.github.lordversa.v2mac"
+  # The root helper that the app installs the first time TUN mode or the kill switch is used.
+  uninstall launchctl: "io.github.lordversa.v2mac.privileged",
+            quit:      "io.github.lordversa.v2mac",
+            delete:    "/Library/PrivilegedHelperTools/io.github.lordversa.v2mac.privileged"
 
   zap trash: [
     "~/Library/Application Support/v2mac",
