@@ -1,13 +1,13 @@
 cask "v2mac" do
-  version "1.17.1"
+  version "1.20.0"
 
   on_arm do
-    sha256 "5590385353f6248f87b1268efd2470450b820a6bce602128b2ca7a7e9875f496"
+    sha256 "3f1a48c6164621a4ff2af750d3eb290504730b540cf053446c6c71530f4a2c8f"
 
     url "https://github.com/v2macapp/v2mac/releases/download/v#{version}/V2Mac-#{version}.dmg"
   end
   on_intel do
-    sha256 "db257cecf39228a5b7e8583b409bea7f854db52332bbac09c3b0765a53a27037"
+    sha256 "c4352155c0289490edd198e598e4aaa2cb504e642dcb14d26bd6cc3df0f7a8bc"
 
     url "https://github.com/v2macapp/v2mac/releases/download/v#{version}/V2Mac-#{version}-intel.dmg"
   end
